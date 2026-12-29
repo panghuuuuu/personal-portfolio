@@ -1,5 +1,8 @@
 #header {
-  margin-top: 8rem;
+  min-height: 100vh;
+  display: grid;
+  align-items: center;
+  padding: 7rem 0 3rem;
 }
 
 .header__container {

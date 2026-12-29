@@ -16,8 +16,9 @@ import { DiPostgresql } from "react-icons/di";
 import { DiPython } from "react-icons/di";
 import { SiDjango } from "react-icons/si";
 import { SiFlutter } from "react-icons/si";
-import { TbCurrencySolana } from "react-icons/tb";
 import { SiTableau } from "react-icons/si";
+import { SiDocker, SiMicrosoftazure } from "react-icons/si";
+import LangChainLogo from "../assets/skills/langchain.svg";
 
 const Skills = () => {
   return (
@@ -25,7 +26,7 @@ const Skills = () => {
       <div className="container skills__container">
         <div className="hero-container">
           <div className="section_header">
-            <div class="section_tag">
+            <div className="section_tag">
               <span>Tools and Skills</span>
             </div>
             <div className="section_description">
@@ -111,6 +112,22 @@ const Skills = () => {
           <h4>
             <SiTableau className="skills__details-icon" />
             <br></br> Tableau
+          </h4>
+          <h4>
+            <SiDocker className="skills__details-icon" />
+            <br></br> Docker
+          </h4>
+          <h4>
+            <SiMicrosoftazure className="skills__details-icon" />
+            <br></br> Microsoft Azure
+          </h4>
+          <h4>
+            <img
+              src={LangChainLogo}
+              className="skills__logo"
+              alt="LangChain"
+            />
+            <br></br> LangChain
           </h4>
         </div>
       </div>

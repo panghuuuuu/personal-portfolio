@@ -25,6 +25,33 @@ body {
   background: var(--color-bg);
   color: var(--color-white);
   line-height: 1.7;
+  background-image:
+    radial-gradient(
+      circle at 15% 15%,
+      rgba(102, 252, 241, 0.055),
+      transparent 22rem
+    ),
+    radial-gradient(
+      circle at 85% 55%,
+      rgba(69, 162, 158, 0.04),
+      transparent 24rem
+    );
+}
+
+section {
+  position: relative;
+  animation: section-reveal 0.8s ease both;
+}
+
+@keyframes section-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 /* =============== GENERAL STYLES ============== */

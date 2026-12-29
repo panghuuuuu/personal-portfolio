@@ -14,18 +14,26 @@
 .skills-content {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(5rem, 1fr));
-  grid-template-rows: repeat(auto-fit, minmax(0px, 10rem));
+  grid-template-rows: repeat(4, 7.25rem);
   align-items: center;
 }
 
 .skills__container h4 {
-  padding: 1rem;
+  padding: 0.35rem;
   text-align: center;
 }
 
 .skills__details-icon {
-  font-size: 75px;
+  font-size: 58px;
   color: var(--color-primary-variant);
+}
+
+.skills__logo {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 0.15rem;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 18px rgba(102, 252, 241, 0.12));
 }
 
 @media screen and (min-width: 850px) {
@@ -34,8 +42,26 @@
   }
 }
 
+@media screen and (max-width: 849px) {
+  .skills-content {
+    grid-template-rows: repeat(auto-fit, 6.25rem);
+  }
+
+  .skills__details-icon,
+  .skills__logo {
+    width: 48px;
+    height: 48px;
+    font-size: 48px;
+  }
+}
+
 @media screen and (min-width: 1080px) {
   #skills {
-    height: 100vh;
+    min-height: 82vh;
+    display: flex;
+    align-items: center;
+  }
+  .skills__container {
+    width: min(var(--container-width-large), 1180px);
   }
 }

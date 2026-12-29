@@ -1,25 +1,49 @@
 export const Position = {
-  "June 2024 - Present": {
+  "August 2025 - Present": {
+    company: "Procter & Gamble Philippines, Inc.",
+    link: "https://ph.pg.com/",
+    positions: [
+      {
+        position: "Software Engineer",
+        description: [
+          "Develop and maintain software solutions that support QA business operations, improve process efficiency, and address enterprise needs.",
+        ],
+      },
+    ],
+    technologies: [
+      "Next.js",
+      "Tailwind CSS",
+      "Microsoft Azure",
+      "GitHub Actions",
+      "LangChain",
+      "AI Agents",
+      "FastAPI",
+    ],
+  },
+
+  "June 2024 - May 2025": {
     company: "Hackazouk Inc.",
     link: "https://www.hackazouk.com/",
     positions: [
       {
         position: "Full Stack Developer",
         description: [
-          "Modernized a client’s CodeIgniter 3 app by migrating to Laravel, improving functionality, design, and performance.",
-          "Developed full-stack, responsive, and efficient web applications for different clients of the consulting team.",
+          "Modernized a client's legacy CodeIgniter 3 application by migrating it to Laravel, improving maintainability, application performance, and overall user experience.",
+          "Designed and developed responsive, full-stack web applications for multiple clients, delivering tailored solutions to meet diverse business requirements.",
         ],
       },
     ],
     technologies: [
       "Laravel",
-      "PHP",
       "Bootstrap",
       "AJAX",
       "jQuery",
       "SASS / SCSS",
+      "Redis",
+      "Docker",
     ],
   },
+
   "June 2023 - May 2024": {
     company: "The Guidon",
     link: "https://theguidon.com/",
@@ -27,26 +51,33 @@ export const Position = {
       {
         position: "Digital Development Staff",
         description: [
-          "Enhanced the mobile responsiveness of The Guidon Archives during the development process using Tailwind and React",
-          "Developed The Guidon UAAP Season 86 Primer using HTML, CSS, and JavaScript",
+          "Improved the accessibility and mobile responsiveness of The Guidon Archives by developing and refining its frontend using React and Tailwind CSS.",
+          "Developed the UAAP Season 86 Primer, an interactive web resource built with HTML, CSS, and JavaScript to make season information more accessible to readers.",
         ],
       },
     ],
-    technologies: ["Tailwind", "React", "HTML", "CSS", "JavaScript"],
+    technologies: ["Tailwind CSS", "React", "HTML", "CSS", "JavaScript"],
   },
-  "Jun - Aug 2022\nJun - Aug 2023 ": {
+
+  "June - August 2022\nJune - August 2023": {
     company: "Ateneo Orientation Seminar",
     link: "https://www.facebook.com/2022OrSem/",
     positions: [
       {
         position: "Web Head • Web Deputy",
         description: [
-          "Leveraged Figma, Django REST, React, and custom scripts to optimize ADMU's freshman website, enhancing design, content management, and performance for 1,500+ users.",
+          "Led the development and optimization of Ateneo's freshman orientation website, leveraging Figma, Django REST Framework, and React to improve its user experience, content management, and performance for 1,500+ incoming students.",
         ],
       },
     ],
-    technologies: ["Django REST", "React", "TailwindCSS", "SCSS/SASS"],
+    technologies: [
+      "Django REST Framework",
+      "React",
+      "Tailwind CSS",
+      "SCSS / SASS",
+    ],
   },
+
   "June 2022 - May 2023": {
     company: "Computer Society of the Ateneo",
     link: "https://compsat.org/",
@@ -54,14 +85,15 @@ export const Position = {
       {
         position: "Vice President for Development and Training",
         description: [
-          "Project-managed and developed Celebrate Your Sparkle website and Fearless company website",
-          "Successfully managed and organized training workshops for more than 100 Dev team members",
-          "Developed an enlistment website where 1,800+ seniors can sign up for their photoshoot schedules",
+          "Led the planning and development of organizational web projects, including the Celebrate Your Sparkle website and Fearless company website, overseeing project execution and delivery.",
+          "Organized and facilitated technical training workshops for 100+ development team members, strengthening technical capabilities and supporting team development.",
+          "Designed and developed an online enlistment platform that streamlined photoshoot scheduling for 1,800+ graduating students.",
         ],
       },
     ],
-    technologies: ["Django REST", "PostgreSQL", "React", "NextJS"],
+    technologies: ["Django REST Framework", "PostgreSQL", "React", "Next.js"],
   },
+
   "June 2021 - May 2023": {
     company: "Google Developer Student Clubs - Loyola",
     link: "https://www.facebook.com/gdscloyola/",
@@ -69,8 +101,8 @@ export const Position = {
       {
         position: "Engineering Lead • Senior Software Engineer",
         description: [
-          "Conducted a workshop on Introduction to Python during Study Jams 2023",
-          "Led the development team and developed the features for adding classes and tasks in the Beadle App, a mobile enlistment assistant application, using Flutter",
+          "Led engineering initiatives and contributed to the development of Beadle, a mobile enlistment assistant application, implementing class and task management features using Flutter.",
+          "Designed and facilitated an Introduction to Python workshop during Study Jams 2023, helping students build foundational programming skills.",
         ],
       },
     ],

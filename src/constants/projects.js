@@ -17,7 +17,7 @@ export const Projects = {
     description:
       "An automated signup system for Ateneo's senior photoshoot, managing 2,500+ signups and improving user experience.",
     github_link: "",
-    live_site: "https://aegis.ateneo.edu/",
+    live_site: "",
     technologies: ["Next.js", "ReactJS", "Django REST"],
   },
   "UAAP Season 86 Primer - First Semester": {
@@ -28,7 +28,7 @@ export const Projects = {
     live_site: "https://theguidon.com/1112/main/uaap-86-primer-volume-1/",
     technologies: ["HTML", "CSS", "JavaScript"],
   },
-  "ADMU OrSem Website": {
+  "ADMU OrSem Website (2022, 2023)": {
     image: OrSem,
     description:
       "A platform providing essential information for 2,500+ freshmen entering Ateneo each year.",
