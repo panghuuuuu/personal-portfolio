@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/personal-portfolio/static/css/main.35c1344f.css",
-    "main.js": "/personal-portfolio/static/js/main.e6312afb.js",
+    "main.css": "/personal-portfolio/static/css/main.bd6e3da2.css",
+    "main.js": "/personal-portfolio/static/js/main.3c25f01a.js",
     "static/media/6.png": "/personal-portfolio/static/media/6.52889a1a838bc1a49648.png",
     "static/media/4.png": "/personal-portfolio/static/media/4.bc05fdb1946678020003.png",
     "static/media/5.png": "/personal-portfolio/static/media/5.01c00bb5286d61ae8090.png",
@@ -9,11 +9,11 @@
     "static/media/Panghulan-Resume.pdf": "/personal-portfolio/static/media/Panghulan-Resume.df6a758882b604ccbf03.pdf",
     "static/media/langchain.svg": "/personal-portfolio/static/media/langchain.3f3409c3b06180bf4d6840c3f81cc844.svg",
     "index.html": "/personal-portfolio/index.html",
-    "main.35c1344f.css.map": "/personal-portfolio/static/css/main.35c1344f.css.map",
-    "main.e6312afb.js.map": "/personal-portfolio/static/js/main.e6312afb.js.map"
+    "main.bd6e3da2.css.map": "/personal-portfolio/static/css/main.bd6e3da2.css.map",
+    "main.3c25f01a.js.map": "/personal-portfolio/static/js/main.3c25f01a.js.map"
   },
   "entrypoints": [
-    "static/css/main.35c1344f.css",
-    "static/js/main.e6312afb.js"
+    "static/css/main.bd6e3da2.css",
+    "static/js/main.3c25f01a.js"
   ]
 }
